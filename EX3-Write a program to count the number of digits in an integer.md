@@ -4,13 +4,13 @@
 To write a C program to implement Tower of Hanoi
 
 ## Algorithm
-1.Start the program.
-2.Declare an integer variable n and count = 0.
-3.Read the integer number n from the user.
-4.If n is 0, then the count of digits is 1.
-5.Otherwise, Repeat the steps while n is not equal to 0. Divide n by 10. Increment count by 1.
-6.Display the value of count.
-7.Stop the program.  
+1. Start the program.
+2. Declare an integer variable n and count = 0.
+3. Read the integer number n from the user.
+4. If n is 0, then the count of digits is 1.
+5. Otherwise, Repeat the steps while n is not equal to 0. Divide n by 10. Increment count by 1.
+6. Display the value of count.
+7. Stop the program.
 
 ## Program:
 ```
