@@ -1,12 +1,4 @@
 # Ex5 
-## Count Inversions in an Array
-## DATE: 23-10-2026
-## AIM:
-To write a Java program  to Count the number of inversions in an array where inversion is defined as: arr[i] > arr[j] and i < j
-
-## Algorithm
-1. Start the program. 
-2. Declare an array arr[] and a variable count = 0 to store the number of inversions.
 3. Read the array elements from the user.
 4. For each pair of elements (arr[i], arr[j]), check if arr[i] > arr[j] and i < j.
 5. If the above condition is true, increment the inversion count.
@@ -62,3 +54,20 @@ public class CountInversions {
     }
 
     public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int[] arr = new int[n];
+        for (int i = 0; i < n; i++) arr[i] = sc.nextInt();
+        System.out.println(mergeSortAndCount(arr, 0, n - 1));
+    }
+}
+
+```
+
+## Output:
+<img width="357" height="240" alt="image" src="https://github.com/user-attachments/assets/2fd053aa-21d5-439b-8af8-78fb80123460" />
+
+
+
+## Result:
+Thus the Java program to to Count the number of inversions in an array where inversion is defined as: arr[i] > arr[j] and i < j is implemented successfully.
