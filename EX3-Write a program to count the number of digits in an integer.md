@@ -1,7 +1,8 @@
-# EX3 Write a program to count the number of digits in an integer.
-## DATE: 23-10-26
+# Ex3
+## Write a program to count the number of digits in an integer.
+## DATE: 23-10-2026
 ## AIM:
-To write a C program to implement Tower of Hanoi
+To write a Java program to count the number of digits in an integer.
 
 ## Algorithm
 1. Start the program.
@@ -13,7 +14,7 @@ To write a C program to implement Tower of Hanoi
 7. Stop the program.
 
 ## Program:
-```
+```java
 /*
 Program to to count the number of digits in an integer
 Developed by: GEETHU R
@@ -46,8 +47,8 @@ public class CountDigits {
 ```
 
 ## Output:
+<img width="543" height="180" alt="image" src="https://github.com/user-attachments/assets/2e4cd75f-cb9c-461e-a79c-e7dec98ff288" />
 
-<img width="543" height="180" alt="513890139-2e4cd75f-cb9c-461e-a79c-e7dec98ff288" src="https://github.com/user-attachments/assets/aad7e9e5-8545-4d17-af98-56b09741ff3b" />
 
 
 ## Result:
